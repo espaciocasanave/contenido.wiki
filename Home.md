@@ -6,6 +6,7 @@
 
 ## Arte Open Sourcer
 * [World of Free and Open Source Art](http://p2pfoundation.net/World_of_Free_and_Open_Source_Art)
+* [proyecto idis mucha data](http://proyectoidis.org/)
 
 ## Referencias
 * [Markdown](http://joedicastro.com/pages/markdown.html) - para saber como formatear este Wiki
