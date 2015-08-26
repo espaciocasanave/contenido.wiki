@@ -15,7 +15,7 @@ A continuación muestro un ejemplo de un documento mínimo que permite empezar a
 ```html
 <!DOCTYPE html>
 <html>
-<head>
+  <head>
     <meta charset="UTF-8">
     <title>El titulo de la página...</title>
     <style>
@@ -29,11 +29,12 @@ A continuación muestro un ejemplo de un documento mínimo que permite empezar a
             background: black;
         }
     </style>
-</head>
-<body>
-<canvas id="visuales"></canvas>
+  </head>
 
-<script>
+  <body>
+    <canvas id="visuales"></canvas>
+
+    <script>
     // Variables utilizadas para determinar como pintar cada cuadro.
     // Por el momento solo 'p' (para acordarme que me refiero a 'posición')
     var p = 0;
@@ -77,7 +78,7 @@ A continuación muestro un ejemplo de un documento mínimo que permite empezar a
 
     // lanzar motor (ejecutar 'pintar' por primera vez, luego se autoagenda)
     pintar();
-</script>
-</body>
+    </script>
+  </body>
 </html>
 ```
