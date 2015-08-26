@@ -34,11 +34,12 @@ A continuación muestro un ejemplo de un documento mínimo que permite empezar a
 <canvas id="visuales"></canvas>
 
 <script>
-    // variables utilizadas para determinar como pintar cada cuadro.
-    // por el momento solo 'p' (para acordarme que me refiero a 'posición')
+    // Variables utilizadas para determinar como pintar cada cuadro.
+    // Por el momento solo 'p' (para acordarme que me refiero a 'posición')
     var p = 0;
 
-    // preparar superficie de dibujo
+    // Preparar superficie de dibujo.
+    // Para empezar pueden ignorar tranquilamente esta parte.
     var visuales = document.getElementById('visuales');
     var ctx = visuales.getContext('2d');
     visuales.width = visuales.clientWidth;
