@@ -41,6 +41,8 @@ A continuación muestro un ejemplo de un documento mínimo que permite empezar a
 
     // Preparar superficie de dibujo.
     // Para empezar pueden ignorar tranquilamente esta parte.
+    // Por ahora lo que importa es que 'ctx' tiene lo que
+    // necesitamos para pintar en el <canvas> llamado 'visuales'.
     var visuales = document.getElementById('visuales');
     var ctx = visuales.getContext('2d');
     visuales.width = visuales.clientWidth;
