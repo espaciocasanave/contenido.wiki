@@ -10,9 +10,9 @@ Hay tres lenguajes diferentes que se utilizan para crear una pagina web. Cada un
   * **CSS**: Este lenguaje sirve para declarar como se deben mostrar en pantalla, en impresora, o dictar (en caso de personas no videntes) los elementos declarados con HTML. Por ejemplo puedo decir que los parrafos tengan color de fondo azul, con texto rojo cursivo y 2cm de margen arriba y a la derecha. Estas declaraciones normalmente se incluyen dentro de un elemento HTML especial llamado ```<style>```.
   * **Javascript**: Se utiliza el javascript para modificar el documento interactivamente una vez que se haya cargado en el navegador y/o también para pintar en un ```<canvas>```, por ejemplo. Las instrucciones de Javascript normalmente se incluyen dentro de un elemento HTML llamado ```<script>```.
 
-A continuación muestro un ejemplo de un documento mínimo que permite empezar a experimentar con pintar cosas en la pantalla dentro de un navegador. Pueden copiar el codigo y pegarlo en un archvio con extension .html para abrirlo en un navegador.
+A continuación muestro un ejemplo de un documento mínimo que permite empezar a experimentar con pintar cosas en la pantalla dentro de un navegador. Pueden copiar el código y pegarlo en un archivo con extensión .html para abrirlo en un navegador.
 
-Hay varios comentarios en el codigo siguiente, pero apenas tenga un poco de tiempo lo voy a desglosar mejor explicando las partes importantes.
+Hay varios comentarios en el código siguiente, pero apenas tenga un poco de tiempo lo voy a desglosar mejor explicando las partes importantes.
 
 ```html
 <!DOCTYPE html>
