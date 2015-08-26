@@ -12,6 +12,8 @@ Hay tres lenguajes diferentes que se utilizan para crear una pagina web. Cada un
 
 A continuación muestro un ejemplo de un documento mínimo que permite empezar a experimentar con pintar cosas en la pantalla dentro de un navegador. Pueden copiar el codigo y pegarlo en un archvio con extension .html para abrirlo en un navegador.
 
+Hay varios comentarios en el codigo siguiente, pero apenas tenga un poco de tiempo lo voy a desglosar mejor explicando las partes importantes.
+
 ```html
 <!DOCTYPE html>
 <html>
