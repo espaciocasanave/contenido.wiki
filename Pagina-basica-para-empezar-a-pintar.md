@@ -59,20 +59,24 @@ A continuación muestro un ejemplo de un documento mínimo que permite empezar a
 
     // motor de dibujo
     function pintar() {
-        actualizar();  // Ejecutar la función de arriba así se actualicen las variables.
+        // Ejecutar la función de arriba así se actualicen las variables.
+        actualizar();
 
         // Borrar la imagen anterior antes de pintar el próximo cuadro.
-        ctx.clearRect(0,0,W,H);  // Pueden probar ver que pasa si eliminan esta linea.
+        // Pueden probar ver que pasa si eliminan esta linea.
+        ctx.clearRect(0,0,W,H);  
 
-        ctx.fillStyle = 'red';  // Elegir el color rojo para las próximas operaciones
+        // Elegir el color rojo para las próximas operaciones
+        ctx.fillStyle = 'red';  
 
-        // Llenar un rectangulo segun las coordenadas especificadas y del color elegido arriba.
+        // Llenar un rectangulo segun las coordenadas 
+        // especificadas y del color elegido arriba.
         ctx.fillRect(p, p, 100, 100);
 
         // Agendar próximo cuadro dentro de 16ms (60 cuadros x seg).
-        // Para hacerlo le paso el nombre de la función que tiene que ejecutar
-        // cuando llegue el momento de pintar el próximo cuadro. No es coincidencia
-        // que haya elegido que se llame 'pintar' jeje.
+        // Para hacerlo le paso el nombre de la función que tiene que
+        // ejecutar cuando llegue el momento de pintar el próximo cuadro.
+        // No es coincidencia que haya elegido que se llame 'pintar' jeje.
         window.requestAnimationFrame(pintar);  
     }
 
