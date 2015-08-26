@@ -1,0 +1,84 @@
+Una pagina en la web se la puede separar en tres aspectos bien definidos.
+
+  * **Contenido**: Texto, imágenes, video, sonido.
+  * **Presentación**: Como se debe ver el contenido arriba mencionado en la pantalla o como comunicárselo incluso a alguien que no puede ver.
+  * **Interacción**: Como el contenido y la presentación cambian de acuerdo a las acciones de los usuarios.
+
+Hay tres lenguajes diferentes que se utilizan para crear una pagina web. Cada uno diseñado especificamente para describir estos tres aspectos básicos.
+
+  * **HTML**: Lenguaje que sirve para declarar el contenido de un documento. Se manejan elementos como \<p> párrafos, \<img> imágenes, \<strong> textos remarcados, \<canvas> superficies en blanco para pintar cualquier cosa y existen varios tipos adicionales de elementos. Actualmente deben haber entre 150 a 200 tipos de elementos diferentes en HTML5. 
+  * **CSS**: Este lenguaje sirve para declarar como se deben mostrar en pantalla, en impresora, o dictar (en caso de personas no videntes) los elementos declarados con HTML. Por ejemplo puedo decir que los parrafos tengan color de fondo azul, con texto rojo cursivo y 2cm de margen arriba y a la derecha. Estas declaraciones normalmente se incluyen dentro de un elemento HTML especial llamado \<style>.
+  * **Javascript**: Se utiliza el javascript para modificar el documento interactivamente una vez que se haya cargado en el navegador y/o también para pintar en un \<canvas>, por ejemplo. Las instrucciones de Javascript normalmente se incluyen dentro de un elemento HTML llamado \<script>.
+
+A continuación muestro un ejemplo de un documento mínimo que permite empezar a experimentar con pintar cosas en la pantalla dentro de un navegador.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+    <style>
+        html, body, canvas {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            margin: 0;
+        }
+        canvas {
+            background: black;
+        }
+    </style>
+</head>
+<body>
+<canvas id="visuales"></canvas>
+
+<script>
+    // estado del mundo
+    var px = 0;
+    var c = 0;
+    var vc = 1;
+
+    // preparar superficie de dibujo
+    var visuales = document.getElementById('visuales');
+    var ctx = visuales.getContext('2d');
+    visuales.width = visuales.clientWidth;
+    visuales.height = visuales.clientHeight;
+    var W = visuales.width;
+    var H = visuales.height;
+
+    // como actualizar las variables antes de pintar
+    function actualizar() {
+        px += 1;
+        c = c + vc;
+        if (c>255)
+            vc = -1;
+        if (c<0)
+            vc = 1;
+    }
+
+    // motor de dibujo
+    function pintar() {
+        actualizar();  // Ejecutar la función de arriba así se actualicen las variables.
+
+        // Borrar la imagen anterior antes de pintar el próximo cuadro.
+        ctx.clearRect(0,0,W,H);  // Pueden probar ver que pasa si eliminan esta linea.
+
+        ctx.fillStyle = 'red';  // Elegir el color rojo para las próximas operaciones
+
+        // Llenar un rectangulo segun las coordenadas especificadas y del color elegido arriba.
+        ctx.fillRect(p, p, 100, 100);
+
+        // Agendar próximo cuadro dentro de 16ms (60 cuadros x seg).
+        // Para hacerlo le paso el nombre de la función que tiene que ejecutar
+        // cuando llegue el momento de pintar el próximo cuadro. No es coincidencia
+        // que haya elegido que se llame 'pintar' jeje.
+        window.requestAnimationFrame(pintar);  
+    }
+
+    // lanzar motor
+    pintar();
+</script>
+</body>
+</html>
+```
