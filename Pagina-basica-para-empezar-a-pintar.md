@@ -64,8 +64,7 @@ A continuación muestro un ejemplo de un documento mínimo que permite empezar a
         ctx.fillStyle = 'red';  
 
         // Llenar un cuadrado de 100px de largo y posicion
-        // según el valor de 'p'. 
-        // especificadas y del color elegido arriba.
+        // según el valor de 'p' y del color elegido arriba.
         ctx.fillRect(p, p, 100, 100);
 
         // Agendar próximo cuadro dentro de 16ms (60 cuadros x seg).
