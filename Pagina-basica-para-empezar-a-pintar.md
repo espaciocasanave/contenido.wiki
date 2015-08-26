@@ -75,7 +75,7 @@ A continuación muestro un ejemplo de un documento mínimo que permite empezar a
         window.requestAnimationFrame(pintar);  
     }
 
-    // lanzar motor
+    // lanzar motor (ejecutar 'pintar' por primera vez, luego se autoagenda)
     pintar();
 </script>
 </body>
