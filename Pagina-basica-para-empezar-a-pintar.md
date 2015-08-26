@@ -14,10 +14,10 @@ A continuación muestro un ejemplo de un documento mínimo que permite empezar a
 
 ```html
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
     <meta charset="UTF-8">
-    <title></title>
+    <title>El titulo de la página...</title>
     <style>
         html, body, canvas {
             position: absolute;
