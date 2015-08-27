@@ -46,6 +46,56 @@ A continuación agregamos un elemento `<canvas>` dentro del `<body>` que servir�
 </html>
 ```
 
+Aunque ya se encuentra en la pagina, no se puede ver nada ya que no especificamos un color diferente para el fondo del `<canvas>`. A continuación creamos un elemento `<style>` donde definiremos la apariencia de la pagina. Elegiremos un fondo negro para los `<canvas>`.
+
+[demo](http://espaciocasanave.github.io/contenido/samples/canvas2.html) 
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>El titulo de la página...</title>
+    <style>
+      canvas {
+        background: black;
+      }
+    </style>
+  </head>
+
+  <body>
+    <canvas id="visuales"></canvas>
+  </body>
+</html>
+```
+
+Ahora se puede ver el `<canvas>` en la pagina. También descubrimos que la pagina tiene un margen que pasamos a eliminar.
+
+[demo](http://espaciocasanave.github.io/contenido/samples/canvas2.html) 
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>El titulo de la página...</title>
+    <style>
+      html, body {
+        position: absolute;
+        margin: 0;
+      }
+      canvas {
+        background: black;
+      }
+    </style>
+  </head>
+
+  <body>
+    <canvas id="visuales"></canvas>
+  </body>
+</html>
+```
+
+
+
 [demo](http://espaciocasanave.github.io/contenido/samples/complete.html) 
 ```html
 <!DOCTYPE html>
