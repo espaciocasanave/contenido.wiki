@@ -94,7 +94,35 @@ Ahora se puede ver el `<canvas>` en la pagina. También descubrimos que la pagin
 </html>
 ```
 
+Queremos que el `<canvas>` ocupe toda la pantalla. De paso nos aseguramos que todo el documento lo haga.
 
+[demo](http://espaciocasanave.github.io/contenido/samples/dimensions.html) 
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>El titulo de la página...</title>
+    <style>
+      html, body, canvas {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+      }
+      canvas {
+        background: black;
+      }
+    </style>
+  </head>
+
+  <body>
+    <canvas id="visuales"></canvas>
+  </body>
+</html>
+```
+
+Nuestro documento se encuentra ahora listo para agregar el dinamismo utilizando javascript dentro de un `<script>`.
 
 [demo](http://espaciocasanave.github.io/contenido/samples/complete.html) 
 ```html
