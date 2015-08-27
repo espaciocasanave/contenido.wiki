@@ -29,7 +29,23 @@ Primero creamos un documento de HTML mínimo. Esto incluye una zona para el enca
 </html>
 ```
 
-...
+A continuación agregamos un elemento `<canvas>` dentro del `<body>` que servirá de superficie de dibujo mas adelante. Ya nomas le asignamos el nombre 'visuales' para poder referirnos a el mas adelante.
+
+[demo](http://espaciocasanave.github.io/contenido/samples/canvas.html) 
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>El titulo de la página...</title>
+  </head>
+
+  <body>
+    <canvas id="visuales"></canvas>
+  </body>
+</html>
+```
+
 [demo](http://espaciocasanave.github.io/contenido/samples/complete.html) 
 ```html
 <!DOCTYPE html>
