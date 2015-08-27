@@ -15,6 +15,7 @@ A continuación muestro un ejemplo de un documento mínimo que permite empezar a
 
 Primero creamos un documento de HTML mínimo. Esto incluye una zona para el encabezado y otra para el cuerpo, que aun esta vacío. En el encabezado definimos el titulo de la pagina, en el cuerpo pondremos el resto mas adelante.
 
+[demo](http://espaciocasanave.github.io/contenido/samples/empty.html) 
 ```html
 <!DOCTYPE html>
 <html>
@@ -29,7 +30,7 @@ Primero creamos un documento de HTML mínimo. Esto incluye una zona para el enca
 ```
 
 ...
-
+[demo](http://espaciocasanave.github.io/contenido/samples/complete.html) 
 ```html
 <!DOCTYPE html>
 <html>
