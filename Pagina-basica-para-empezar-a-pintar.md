@@ -70,7 +70,7 @@ Aunque ya se encuentra en la pagina, no se puede ver nada ya que no especificamo
 
 Ahora se puede ver el `<canvas>` en la pagina. También descubrimos que la pagina tiene un margen que pasamos a eliminar.
 
-[demo](http://espaciocasanave.github.io/contenido/samples/canvas2.html) 
+[demo](http://espaciocasanave.github.io/contenido/samples/margins.html) 
 ```html
 <!DOCTYPE html>
 <html>
