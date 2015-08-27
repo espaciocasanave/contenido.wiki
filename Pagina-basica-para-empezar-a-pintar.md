@@ -12,7 +12,23 @@ Hay tres lenguajes diferentes que se utilizan para crear una pagina web. Cada un
 
 A continuación muestro un ejemplo de un documento mínimo que permite empezar a experimentar con pintar cosas en la pantalla dentro de un navegador. Pueden copiar el código y pegarlo en un archivo con extensión .html para abrirlo en un navegador.
 
-Hay varios comentarios en el código siguiente, pero apenas tenga un poco de tiempo lo voy a desglosar mejor explicando las partes importantes.
+
+Primero creamos un documento de HTML mínimo. Esto incluye una zona para el encabezado y otra para el cuerpo, que aun esta vacío. En el encabezado definimos el titulo de la pagina, en el cuerpo pondremos el resto mas adelante.
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>El titulo de la página...</title>
+  </head>
+
+  <body>
+  </body>
+</html>
+```
+
+...
 
 ```html
 <!DOCTYPE html>
