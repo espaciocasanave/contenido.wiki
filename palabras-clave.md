@@ -4,3 +4,8 @@
 
 [wiki](https://es.wikipedia.org/wiki/Wiki)
 
+[reddit](https://es.wikipedia.org/wiki/Reddit)
+
+[youtube](https://es.wikipedia.org/wiki/YouTube)
+
+
