@@ -1,9 +1,3 @@
-integrantes:
-            sebastian ferreyra.
-            marcos espindola.
-            enzo palavecino.
-            roberto arias.
-            facundo lezcano.
-
-obra 1 :proyecto en proceso : - ¨MEDIUM¨ - instalacion
-                            
+TRIPULANTES 
+Colectivo de artistas formado en Santiago del Estero en el año 2015, integrado por Roberto Arias, Sebastián Ferreyra, Marcos Espindola, Facundo Lezcano y Enzo Palavecino.
+El colectivo propone enfocarse en la investigación, experimentación y producción en el cruce entre Arte y Tecnología ( incluyendo el uso de la programación), ademas en el proceso creativo de construcción de obra de autoría colectiva desarrollando métodos, estrategias, modelos etc,     así también en el trabajo interdisciplinario con otros artistas de diferentes escenas y en la investigación - difusión de las oportunidades que brindan las iniciativas de código abierto (open source), comunidades colaborativas globales, open frameworks, etc., que posibilitan la creación de obras interactivas gracias a las ventajas que ofrece Internet como soporte.
