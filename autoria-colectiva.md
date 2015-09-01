@@ -6,3 +6,5 @@
 [estetica relacional](https://www.youtube.com/watch?v=cS15uD2VHgc)
 
 [estetica relacional ( lululatv )](https://www.youtube.com/watch?v=TUqn9tj3fzE)
+
+[The LXD: In the Internet age, dance evolves ...](http://www.ted.com/talks/the_lxd_in_the_internet_age_dance_evolves#)
