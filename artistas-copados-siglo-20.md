@@ -1,3 +1,3 @@
-https://www.youtube.com/watch?v=eU7V4GyEuXA
+[John Baldessari](https://www.youtube.com/watch?v=eU7V4GyEuXA)
 
-http://boladenieve.org.ar/artista/41/macchi-jorge
+[jorge macchi](http://boladenieve.org.ar/artista/41/macchi-jorge)
