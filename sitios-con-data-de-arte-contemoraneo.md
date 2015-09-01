@@ -1,5 +1,5 @@
-http://www.palimpalem.com/3/Hero2/index.html?body31.html
+[palimpalem (revista)](http://www.palimpalem.com/3/Hero2/index.html?body31.html)
 
-http://www.ramona.org.ar/
+[ramona](http://www.ramona.org.ar/)
 
-http://boladenieve.org.ar/
+[bola de nieve](http://boladenieve.org.ar/)
