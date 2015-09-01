@@ -1,8 +1,1 @@
-galeria
-capazitacion ejemplo talleres, clinicas, seminarios etc
-ciclos de proyecciones
-comidas colectivas
-biblioteca especializada
-estudio creativo ejem videoclips,diseño grafico etc
-residencias
-etc
+La propuesta es generar un espacio de trabajo, abierto a la comunidad y enfocado en la práctica contemporánea de las artes visuales que sirva para investigar, experimentar, capacitar, debatir y promover el potencial en el cruce entre arte y tecnología , a su vez estableciendo un diálogo con otras redes a nivel nacional y global. Se llevaría a cabo a través del uso del espacio para exposiciones, galeria, ciclos de proyecciones, talleres y laboratorios experimentales. También contamos con el apoyo de diferentes especialistas en danza, teatro, arte, música e informática habilitados para capacitar, organizar y gestionar el uso del espacio.
