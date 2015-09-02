@@ -8,3 +8,5 @@
 [estetica relacional ( lululatv )](https://www.youtube.com/watch?v=TUqn9tj3fzE)
 
 [The LXD: In the Internet age, dance evolves ...](http://www.ted.com/talks/the_lxd_in_the_internet_age_dance_evolves#)
+
+[definiciones(articulo)](http://queaprendemoshoy.com/tipos-de-obras-i-obras-en-colaboracion-o-de-autoria-conjunta-y-obras-colectivas/)
