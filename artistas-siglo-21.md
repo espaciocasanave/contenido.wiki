@@ -5,3 +5,5 @@
 [casey reas](https://www.youtube.com/watch?v=_8DMEHxOLQE) 
 
 [fernanda viegas](https://www.youtube.com/watch?v=gORdy0YEsGU)
+
+[rgb3000 (Media research lab)](http://www.rgb3000.com/)
