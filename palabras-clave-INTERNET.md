@@ -1,3 +1,9 @@
+[hipertexto](https://es.wikipedia.org/wiki/Hipertexto)
+
+[hipermedia](https://es.wikipedia.org/wiki/Hipermedia)
+
+[Aldea global](https://es.wikipedia.org/wiki/Aldea_global)
+
 [git](https://es.wikipedia.org/wiki/Git)
 
 [github](https://es.wikipedia.org/wiki/GitHub)
