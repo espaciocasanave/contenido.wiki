@@ -6,3 +6,5 @@
 
 [metafora](https://es.wikipedia.org/wiki/Met%C3%A1fora)
 
+[escritura](https://es.wikipedia.org/wiki/Escritura)
+
