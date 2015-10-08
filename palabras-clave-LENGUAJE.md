@@ -1,3 +1,5 @@
+[Experimental Poetics Based on Sound Poetry Today](https://www.questia.com/library/journal/1P3-72547876/experimental-poetics-based-on-sound-poetry-today)
+
 [metalenguaje](https://es.wikipedia.org/wiki/Metalenguaje)
 
 [Lenguaje](https://es.wikipedia.org/wiki/Lenguaje)
