@@ -11,3 +11,6 @@
 
 [este tambien che alos de cualca]
 (https://www.youtube.com/watch?v=mm4RrQIxqiM)
+
+[sobre eduardo mateo, muchos flasheros hablan]
+(https://www.youtube.com/watch?v=6ISK9c4b_nY)
