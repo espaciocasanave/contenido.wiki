@@ -12,5 +12,9 @@
 [este tambien che alos de cualca]
 (https://www.youtube.com/watch?v=mm4RrQIxqiM)
 
-[sobre eduardo mateo, muchos flasheros hablan]
+[sobre eduardo mateo, muchos flasheros hablan 2 partes]
 (https://www.youtube.com/watch?v=6ISK9c4b_nY)
+
+[Lo Pasado Pensado - Revista Humor - 2008 (1 de 4) todos flaheros]
+(https://www.youtube.com/watch?v=N4j_siUr8zI)
+
