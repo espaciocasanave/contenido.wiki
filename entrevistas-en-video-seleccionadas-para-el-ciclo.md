@@ -1,3 +1,5 @@
+[a saborido alta entrevista enfocada a como flashean con capusoto y demas]
+(https://www.youtube.com/watch?v=wiDYwgE-jOw)
 [entrevista a gaspar noe por marilin manson](https://www.youtube.com/watch?v=4XMiiC19iI8)
 min 5.55 en adelante
 
