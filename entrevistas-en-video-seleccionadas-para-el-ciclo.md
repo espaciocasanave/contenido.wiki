@@ -8,3 +8,6 @@
 
 
 [docu de bansky "'Exit Through the Gift Shop': Las calles son nuestras"](https://www.youtube.com/watch?v=1qch7V_9jYA)
+
+[este tambien che alos de cualca]
+(https://www.youtube.com/watch?v=mm4RrQIxqiM)
