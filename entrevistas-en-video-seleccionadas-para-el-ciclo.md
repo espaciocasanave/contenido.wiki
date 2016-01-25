@@ -1,3 +1,6 @@
+[Entrevista a Ryoichi Kurokawa enfocado al proceso creativo audiovisual]
+(https://www.youtube.com/watch?v=2oF59aW3klk)
+
 [a saborido alta entrevista enfocada a como flashean con capusoto y demas]
 (https://www.youtube.com/watch?v=wiDYwgE-jOw)
 
