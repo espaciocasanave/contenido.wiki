@@ -1,3 +1,7 @@
+[a roberto gomez bolaños por jorge guinzburg]
+(https://www.youtube.com/watch?v=lVorDxawqaM)
+
+
 [Entrevista a Ryoichi Kurokawa enfocado al proceso creativo audiovisual]
 (https://www.youtube.com/watch?v=2oF59aW3klk)
 
